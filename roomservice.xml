@@ -13,6 +13,13 @@
  <remove-project name="LineageOS/android_system_netd" />
  <project name="amdev01/android_frameworks_opt_net_wifi" path="frameworks/opt/net/wifi" remote="github" revision="cm-14.1" />
  <project name="amdev01/android_system_netd" path="system/netd" remote="github" revision="cm-14.1" />
+ <!-- Sensors: retry HAL open until sensors.qcom is ready (empty-list race) -->
+ <remove-project name="LineageOS/android_frameworks_native" />
+ <project name="amdev01/android_frameworks_native" path="frameworks/native" remote="github" revision="cm-14.1" />
+ <!-- microG: FAKE_PACKAGE_SIGNATURE is signature|privileged, GmsCore is a fused location provider -->
+ <remove-project name="LineageOS/android_frameworks_base" />
+ <project name="amdev01/android_frameworks_base_cm14" path="frameworks/base" remote="github" revision="cm-14.1" />
+ <project name="amdev01/v4xx-microg-prebuilts" path="vendor/microg" remote="github" revision="stable/cm-14.1" />
  <!-- End v4xx -->
  <project name="LineageOS/android_external_sony_boringssl-compat" path="external/sony/boringssl-compat" remote="github" revision="cm-14.1"  />
  <project name="LineageOS/android_device_qcom_common" path="device/qcom/common" remote="github" revision="cm-14.1" />

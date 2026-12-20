@@ -20,6 +20,11 @@
  <remove-project name="LineageOS/android_frameworks_base" />
  <project name="amdev01/android_frameworks_base_cm14" path="frameworks/base" remote="github" revision="cm-14.1" />
  <project name="amdev01/v4xx-microg-prebuilts" path="vendor/microg" remote="github" revision="dev/cm-14.1" />
+ <!-- Phone: InCall cleanup crash and empty baseband retry -->
+ <remove-project name="LineageOS/android_packages_apps_Dialer" />
+ <remove-project name="LineageOS/android_frameworks_opt_telephony" />
+ <project name="amdev01/android_packages_apps_Dialer" path="packages/apps/Dialer" remote="github" revision="cm-14.1" />
+ <project name="amdev01/android_frameworks_opt_telephony" path="frameworks/opt/telephony" remote="github" revision="cm-14.1" />
  <!-- End v4xx -->
  <project name="LineageOS/android_external_sony_boringssl-compat" path="external/sony/boringssl-compat" remote="github" revision="cm-14.1"  />
  <project name="LineageOS/android_device_qcom_common" path="device/qcom/common" remote="github" revision="cm-14.1" />

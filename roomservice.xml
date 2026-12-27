@@ -25,6 +25,9 @@
  <remove-project name="LineageOS/android_frameworks_opt_telephony" />
  <project name="amdev01/android_packages_apps_Dialer" path="packages/apps/Dialer" remote="github" revision="cm-14.1" />
  <project name="amdev01/android_frameworks_opt_telephony" path="frameworks/opt/telephony" remote="github" revision="cm-14.1" />
+ <!-- ART: guard null HeapReference in ModUnionTableReferenceCache (HeapTaskDaemon SIGSEGV) -->
+ <remove-project name="LineageOS/android_art" />
+ <project name="amdev01/android_art" path="art" remote="github" revision="cm-14.1" />
  <!-- End v4xx -->
  <project name="LineageOS/android_external_sony_boringssl-compat" path="external/sony/boringssl-compat" remote="github" revision="cm-14.1"  />
  <project name="LineageOS/android_device_qcom_common" path="device/qcom/common" remote="github" revision="cm-14.1" />
